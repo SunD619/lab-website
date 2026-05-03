@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>GUO实验室</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* 顶部导航 */
+        .nav {
+            background: #333;
+            color: white;
+            padding: 15px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* 主页横幅 */
+        .hero {
+            background: #4CAF50;
+            color: white;
+            padding: 60px;
+            text-align: center;
+        }
+
+        /* 内容区 */
+        .section {
+            padding: 40px;
+        }
+
+        /* 成员卡片 */
+        .members {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            width: 150px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 导航 -->
+<div class="nav">
+    <a href="#">首页</a>
+    <a href="#about">实验室介绍</a>
+    <a href="#members">成员</a>
+    <a href="#contact">联系方式</a>
+</div>
+
+<!-- 横幅 -->
+<div class="hero">
+    <h1>XXX实验室</h1>
+    <p>专注于AI与软件工程</p>
+</div>
+
+<!-- 实验室介绍 -->
+<div id="about" class="section">
+    <h2>实验室介绍</h2>
+    <p>这里写你老师实验室的介绍，比如研究方向、成果等。</p>
+</div>
+
+<!-- 成员 -->
+<div id="members" class="section">
+    <h2>团队成员</h2>
+    <div class="members">
+        <div class="card">
+            <h3>郭文强</h3>
+            <p>教授</p>
+        </div>
+        <div class="card">
+            <h3>李四</h3>
+            <p>研究生</p>
+        </div>
+    </div>
+</div>
+
+<!-- 联系方式 -->
+<div id="contact" class="section">
+    <h2>联系方式</h2>
+    <p>Email: example@lab.com</p>
+</div>
+
+</body>
+</html>
